@@ -1,0 +1,17 @@
+C:\Users\itlgu\Desktop\HotelReservationSystem\obj\Debug\HotelReservationSystem.csproj.AssemblyReference.cache
+C:\Users\itlgu\Desktop\HotelReservationSystem\obj\Debug\HotelReservationSystem.Properties.Resources.resources
+C:\Users\itlgu\Desktop\HotelReservationSystem\obj\Debug\HotelReservationSystem.Services.RoomForm.resources
+C:\Users\itlgu\Desktop\HotelReservationSystem\obj\Debug\HotelReservationSystem.csproj.GenerateResource.cache
+C:\Users\itlgu\Desktop\HotelReservationSystem\obj\Debug\HotelReservationSystem.csproj.CoreCompileInputs.cache
+C:\Users\itlgu\Desktop\HotelReservationSystem\obj\Debug\HotelReservationSystem.Services.ClientForm.resources
+C:\Users\itlgu\Desktop\HotelReservationSystem\bin\Debug\HotelReservationSystem.exe.config
+C:\Users\itlgu\Desktop\HotelReservationSystem\bin\Debug\HotelReservationSystem.exe
+C:\Users\itlgu\Desktop\HotelReservationSystem\bin\Debug\HotelReservationSystem.pdb
+C:\Users\itlgu\Desktop\HotelReservationSystem\bin\Debug\Newtonsoft.Json.dll
+C:\Users\itlgu\Desktop\HotelReservationSystem\bin\Debug\Newtonsoft.Json.xml
+C:\Users\itlgu\Desktop\HotelReservationSystem\obj\Debug\HotelRes.78B415D4.Up2Date
+C:\Users\itlgu\Desktop\HotelReservationSystem\obj\Debug\HotelReservationSystem.exe
+C:\Users\itlgu\Desktop\HotelReservationSystem\obj\Debug\HotelReservationSystem.pdb
+C:\Users\itlgu\Desktop\HotelReservationSystem\obj\Debug\HotelReservationSystem.Form1.resources
+C:\Users\itlgu\Desktop\HotelReservationSystem\obj\Debug\HotelReservationSystem.Dashboard.resources
+C:\Users\itlgu\Desktop\HotelReservationSystem\obj\Debug\HotelReservationSystem.Reservartion.resources

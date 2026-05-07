@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HotelReservationSystem", "HotelReservationSystem.csproj", "{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {037EA0C6-AF1E-4D9A-93BA-F25FEF2FB8DD}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,287 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|c:\\users\\itlgu\\desktop\\hotelreservationsystem\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\services\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:services\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\services\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:services\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\models\\rooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:models\\rooms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|c:\\users\\itlgu\\desktop\\hotelreservationsystem\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|c:\\users\\itlgu\\desktop\\hotelreservationsystem\\reservartion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:reservartion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|c:\\users\\itlgu\\desktop\\hotelreservationsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\services\\roomform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:services\\roomform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|c:\\users\\itlgu\\desktop\\hotelreservationsystem\\reservartion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:reservartion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|c:\\users\\itlgu\\desktop\\hotelreservationsystem\\services\\roomform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:services\\roomform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\services\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2ABC43E5-773B-47B2-B7C0-B6D2C9A50D42}|HotelReservationSystem.csproj|solutionrelative:services\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Dashboard.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Dashboard.cs",
+              "RelativeToolTip": "Dashboard.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowBwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T15:34:55.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Dashboard.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T14:55:48.115Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Services\\ClientForm.cs",
+              "RelativeDocumentMoniker": "Services\\ClientForm.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Services\\ClientForm.cs [Design]",
+              "RelativeToolTip": "Services\\ClientForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T03:08:12.152Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientForm.cs",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Services\\ClientForm.cs",
+              "RelativeDocumentMoniker": "Services\\ClientForm.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Services\\ClientForm.cs",
+              "RelativeToolTip": "Services\\ClientForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T03:12:21.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "Models\\Reservation.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Models\\Reservation.cs",
+              "RelativeToolTip": "Models\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:36:36.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "Models\\Client.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Models\\Client.cs",
+              "RelativeToolTip": "Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:36:02.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Rooms.cs",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Models\\Rooms.cs",
+              "RelativeDocumentMoniker": "Models\\Rooms.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Models\\Rooms.cs",
+              "RelativeToolTip": "Models\\Rooms.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:35:04.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Services\\ApiService.cs",
+              "RelativeToolTip": "Services\\ApiService.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAADwvxEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:40:05.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Reservartion.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Reservartion.cs",
+              "RelativeDocumentMoniker": "Reservartion.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Reservartion.cs [Design]",
+              "RelativeToolTip": "Reservartion.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T15:14:40.61Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:30:34.997Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RoomForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Services\\RoomForm.cs",
+              "RelativeDocumentMoniker": "Services\\RoomForm.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Services\\RoomForm.cs [Design]",
+              "RelativeToolTip": "Services\\RoomForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:47:29.008Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Reservartion.cs",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Reservartion.cs",
+              "RelativeDocumentMoniker": "Reservartion.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Reservartion.cs",
+              "RelativeToolTip": "Reservartion.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T15:20:30.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAUwEIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T14:41:20.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RoomForm.cs",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Services\\RoomForm.cs",
+              "RelativeDocumentMoniker": "Services\\RoomForm.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Services\\RoomForm.cs",
+              "RelativeToolTip": "Services\\RoomForm.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:55:26.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T03:55:00.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClientForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Services\\ClientForm.Designer.cs",
+              "RelativeDocumentMoniker": "Services\\ClientForm.Designer.cs",
+              "ToolTip": "C:\\Users\\itlgu\\Desktop\\HotelReservationSystem\\Services\\ClientForm.Designer.cs",
+              "RelativeToolTip": "Services\\ClientForm.Designer.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAADgv5UAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T03:48:11.058Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
