@@ -46,6 +46,9 @@ namespace HotelReservationSystem.Services
             MessageBox.Show("Client Added Successfully");
 
             await LoadClients();
+            txtName.Clear();
+            txtEmail.Clear();
+            txtContact.Clear();
         }
 
         private async void btnUpdate_Click(object sender, EventArgs e)
@@ -63,6 +66,9 @@ namespace HotelReservationSystem.Services
             MessageBox.Show("Client Updated Successfully");
 
             await LoadClients();
+            txtName.Clear();
+            txtEmail.Clear();
+            txtContact.Clear();
         }
 
         private async void btnDelete_Click(object sender, EventArgs e)
@@ -72,6 +78,9 @@ namespace HotelReservationSystem.Services
             MessageBox.Show("Client Deleted Successfully");
 
             await LoadClients();
+            txtName.Clear();
+            txtEmail.Clear();
+            txtContact.Clear();
         }
 
         private void dgvClients_CellClick(object sender, DataGridViewCellEventArgs e)

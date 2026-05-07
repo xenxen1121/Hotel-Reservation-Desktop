@@ -139,5 +139,11 @@
   <ItemGroup>
     <None Include="Resources\waiting-list.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\five-stars.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\schedule.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

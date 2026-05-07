@@ -63,6 +63,9 @@ namespace HotelReservationSystem.Services
             MessageBox.Show("Room Added Successfully");
 
             await LoadRooms();
+            txtPrice.Clear();
+            txtRoomNum.Clear();
+            cbxRoomType.SelectedIndex = -1;
         }
 
         private async void btnUpdate_Click_1(object sender, EventArgs e)
@@ -81,6 +84,9 @@ namespace HotelReservationSystem.Services
             MessageBox.Show("Room Updated Successfully");
 
             await LoadRooms();
+            txtPrice.Clear();
+            txtRoomNum.Clear();
+            cbxRoomType.SelectedIndex = -1;
         }
 
         private async void btnDelete_Click_1(object sender, EventArgs e)
@@ -90,11 +96,11 @@ namespace HotelReservationSystem.Services
             MessageBox.Show("Room Deleted Successfully");
 
             await LoadRooms();
+            txtPrice.Clear();
+            txtRoomNum.Clear();
+            cbxRoomType.SelectedIndex = -1;
         }
 
-        private async void btnLoad_Click_1(object sender, EventArgs e)
-        {
-            await LoadRooms();
-        }
+       
     }
 }

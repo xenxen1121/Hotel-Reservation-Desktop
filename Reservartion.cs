@@ -33,6 +33,10 @@ namespace HotelReservationSystem
             };
 
             await apiService.AddReservation(reservation);
+            cbxClient.SelectedIndex = -1;
+            cbxRoom.SelectedIndex = -1;
+            dtpCheckIn.Value = DateTime.Now;
+            dtpCheckOut.Value = DateTime.Now;
         }
 
         private async void btnUpdate_Click(object sender, EventArgs e)
@@ -51,6 +55,10 @@ namespace HotelReservationSystem
             MessageBox.Show("Reservation Updated Successfully");
 
             await LoadReservations();
+            cbxClient.SelectedIndex = -1;
+            cbxRoom.SelectedIndex = -1;
+            dtpCheckIn.Value = DateTime.Now;
+            dtpCheckOut.Value = DateTime.Now;
         }
 
         private async void btnDelete_Click(object sender, EventArgs e)
@@ -60,6 +68,10 @@ namespace HotelReservationSystem
             MessageBox.Show("Reservation Deleted Successfully");
 
             await LoadReservations();
+            cbxClient.SelectedIndex = -1;
+            cbxRoom.SelectedIndex = -1;
+            dtpCheckIn.Value = DateTime.Now;
+            dtpCheckOut.Value = DateTime.Now;
         }
 
         private void dgvReservations_CellClick(object sender, DataGridViewCellEventArgs e)
